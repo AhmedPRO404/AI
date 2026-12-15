@@ -1,0 +1,14 @@
+[
+ {
+  "username": "Ahmed_Sameh",
+  "role": "owner",
+  "salt": "vipai-owner-v1",
+  "hash": "44c244cc6d964429aacbeb503274aeb137ebf27243e4a09a80a76e000c829c4c"
+ },
+ {
+  "username": "santa",
+  "role": "user",
+  "salt": "vip-2f62b0d1825d8df4",
+  "hash": "dd4c6caad0008dcc157d22ad7230e078089dcc91d9471715ab53f8be955439c0"
+ }
+]
